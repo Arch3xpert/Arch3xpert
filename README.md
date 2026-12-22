@@ -61,6 +61,7 @@ class Skills:
 
 ## Featured Projects
 
+- 📚 **[telegram-auto-quiz-bot](https://github.com/Arch3xpert/telegram-auto-quiz-bot)** — fork it, add your token, your own auto quiz bot is ready ([@SBExam_Bot](https://t.me/SBExam_Bot) live)
 - 🛠️ **[HackingTool](https://github.com/Arch3xpert/HackingTool)** — all-in-one hacking tool collection in Python
 - 🔎 **[UsernameFinder](https://github.com/Arch3xpert/UsernameFinder)** — find usernames across platforms
 - 🖥️ **[windows-rdp](https://github.com/Arch3xpert/windows-rdp)** — Windows RDP setup scripts
